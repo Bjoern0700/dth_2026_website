@@ -39,7 +39,7 @@ https://er.educause.edu/articles/2009/7/is-there-such-a-thing-as-free-software-t
 
 
 
-You can also add images from the assets folder:
+You can also add images from the assets folder::
 
 ![The beach at Skagen](./assets/images/skagen.jpg)
 
