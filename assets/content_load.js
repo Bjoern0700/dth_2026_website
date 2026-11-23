@@ -104,7 +104,4 @@ if (totalCount) {
     .catch((error) => {
       totalCount.textContent = "Could not count: " + error.message;
     });
-}the characters a reader sees, including spaces, but not the markdown symbols.
-function countCharacters(text) {
-  return text.replace(/\s+/g, " ").trim().length;
 }
