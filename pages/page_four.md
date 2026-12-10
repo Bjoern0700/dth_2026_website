@@ -11,4 +11,6 @@ A way in which cyber-attacks, especially supported by AI can be stopped is to ho
 
 ## References
 
-https://github.com/skainguyen1412/QuickSummary (Accessed: 9 October, 2026)
+Article 
+https://ing.dk/artikel/danish-star-ceo-hacked-emails-links-scam-website 
+ (Accessed: 4 December, 2026)
