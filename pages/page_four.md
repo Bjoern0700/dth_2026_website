@@ -5,16 +5,7 @@ Thorborg seemed to have send a business-related mail unrelated to the journalist
 
 Cyber-attacks nowadays are hyper-targeting and hyper-personalized to the victims they mean to attack. In these situations, due to humans sometimes tenting to be more curious than cautious, such cases can happen easily. 
 
-### QuickSummary as the chosen Github repository
-
-
-It does not only consist of text summarizing but also includes multimedia-oriented features such as transcription and summarization of content of audio, video and image. 
-
-
-It uses the “MIT licence” to run under. Its last change was committed on September 4th 2025, there is one contributor for it who goes by the username “skainguyen1412” (Thien Nguyen). The app is free, which is an advantage, but one issue as one might think of it is, that it only is available for download and not as a website. 
-
-
-In general, it is a great approach working together with the idea of summarizing content of whatever sort, but an issue, coming to mind is, that it works through AI. Just as humans, AI also makes mistakes and giving it full trust to one’s work seems a bit much. Because whatever project it helps you working on, there might appear errors from AI as well, but the responsibility relies on the user of it. So, there is that. AI generally should be seen as a tool to help with whatever tasks a person has to do with, but not to do the work for them. Here it might seem to include a double standard, to think of a tool, but not trusting it 100%. 
+Including artificial intelligence to the hacking attacks in this step helps the attacker for the specific content for the attack. AI adjusts the writer’s way of articulating that much to the victim that has been hacked, to the other victim that gets attacked through it, that AI helps the hacker imitating their way of using words and might start to sound like the person from whom the email has been sent. The artificial intelligence searches online way more rapidly for information than a person could about the victim and their way of formulation and writing style. This builds the trust the attacker needs to make, depending in how many parties are involved. Typically, only the one part or both parts “willingly” confirming the information is the confirmation the attacker requires to continue their intention without the victim even knowing. And by willingly is meant that depending on how many parties are involved in the attack, they got tricked. 
 
 ## References
 
