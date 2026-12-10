@@ -1,4 +1,4 @@
-  # Useful open source project in german studies
+  # Spear phishing
 
 ## A tool for summaries of books and all sorts of text
 
