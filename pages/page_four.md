@@ -14,3 +14,15 @@ A way in which cyber-attacks, especially supported by AI can be stopped is to ho
 Article 
 https://ing.dk/artikel/danish-star-ceo-hacked-emails-links-scam-website 
  (Accessed: 4 December, 2026)
+
+ Image 1
+ https://www.excelsior.edu/article/computer-programming-vs-computer-science/ (Accessed: 6 December, 2026)
+
+ Image 2
+https://www.simplilearn.com/best-programming-languages-start-learning-today-article (Accessed: 6 December, 2026)
+
+Image 3
+https://www.thoughtco.com/what-is-programming-958331 (Accessed: 6 December, 2026)
+
+Image 4
+https://www.herzing.edu/description/computer-programmer (Accessed: 6 December, 2026)
