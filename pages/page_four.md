@@ -12,7 +12,7 @@ A way in which cyber-attacks, especially supported by AI can be stopped is to ho
 ## References
 
 **Article** 
-Moreau, Therese. 2026. **Danish star CEO hacked: Emails with links to a scam website**. In Ingeniøren. 
+Moreau, Therese. 2026. *Danish star CEO hacked: Emails with links to a scam website*. In Ingeniøren. 
 https://ing.dk/artikel/danish-star-ceo-hacked-emails-links-scam-website 
  (Accessed: 4 December, 2026)
 
